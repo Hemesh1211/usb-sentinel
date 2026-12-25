@@ -36,7 +36,7 @@
 
 ---
 
-## 📸 Original App Screenshots
+## 📸  App Screenshots
 
 > All screenshots below are **real captures** rendered directly from USB Sentinel's built-in Windows 11 Pro demo dataset (`python3 -m usb_sentinel demo --reset`) — showing both the self-contained **HTML forensic report** and live **ANSI-colored CLI output**.
 
