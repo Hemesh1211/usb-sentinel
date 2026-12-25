@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="USB Sentinel — Windows USB Activity Investigator">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="48%" stop-color="#111d38"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="15%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="88%" cy="72%" r="40%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glow2)"/>
+  <rect x="1.5" y="1.5" width="1197" height="257" rx="17" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2"/>
+
+  <!-- Decorative trace lines -->
+  <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="2" fill="none">
+    <path d="M 920 55 H 1040 L 1070 85 H 1150"/>
+    <path d="M 880 128 H 1005 L 1030 105 H 1140"/>
+    <path d="M 950 200 H 1060 L 1090 170 H 1160"/>
+    <circle cx="920" cy="55" r="4" fill="#38bdf8"/>
+    <circle cx="880" cy="128" r="4" fill="#a78bfa"/>
+    <circle cx="950" cy="200" r="4" fill="#f472b6"/>
+    <circle cx="1150" cy="85" r="4" fill="#22c55e"/>
+    <circle cx="1140" cy="105" r="4" fill="#38bdf8"/>
+    <circle cx="1160" cy="170" r="4" fill="#f59e0b"/>
+  </g>
+
+  <!-- Shield + USB Trident Icon -->
+  <g transform="translate(76, 52)">
+    <path d="M68 0 L132 24 V74 C132 118 103 148 68 160 C33 148 4 118 4 74 V24 Z" fill="url(#shieldGrad)" fill-opacity="0.22" stroke="url(#accent)" stroke-width="3.5"/>
+    <path d="M68 20 L114 38 V73 C114 106 93 129 68 139 C43 129 22 106 22 73 V38 Z" fill="#0f172a" fill-opacity="0.78"/>
+    <!-- USB icon inside shield -->
+    <g stroke="#f8fafc" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <line x1="68" y1="112" x2="68" y2="45"/>
+      <polyline points="59,54 68,43 77,54"/>
+      <path d="M68 90 L48 76 V64"/>
+      <path d="M68 82 L88 68 V58"/>
+    </g>
+    <circle cx="68" cy="114" r="6" fill="#38bdf8"/>
+    <circle cx="48" cy="61" r="4.8" fill="#22c55e"/>
+    <rect x="83" y="51" width="10" height="10" rx="2" fill="#f59e0b"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="248" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="56" font-weight="800" fill="#f8fafc" letter-spacing="-1">
+    USB <tspan fill="url(#accent)">Sentinel</tspan>
+  </text>
+  <text x="250" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="22" font-weight="500" fill="#cbd5e1">
+    Windows USB Activity Investigator &amp; Digital Forensics Toolkit
+  </text>
+
+  <!-- Mini colored feature pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700">
+    <rect x="250" y="174" width="138" height="30" rx="15" fill="#0ea5e9" fill-opacity="0.18" stroke="#38bdf8" stroke-opacity="0.55"/>
+    <text x="319" y="194" text-anchor="middle" fill="#7dd3fc">USBSTOR &amp; PnP</text>
+
+    <rect x="400" y="174" width="166" height="30" rx="15" fill="#8b5cf6" fill-opacity="0.18" stroke="#a78bfa" stroke-opacity="0.55"/>
+    <text x="483" y="194" text-anchor="middle" fill="#ddd6fe">Windows Event Logs</text>
+
+    <rect x="578" y="174" width="144" height="30" rx="15" fill="#f59e0b" fill-opacity="0.18" stroke="#fbbf24" stroke-opacity="0.55"/>
+    <text x="650" y="194" text-anchor="middle" fill="#fde68a">Risk &amp; Alerts</text>
+
+    <rect x="734" y="174" width="132" height="30" rx="15" fill="#22c55e" fill-opacity="0.18" stroke="#4ade80" stroke-opacity="0.55"/>
+    <text x="800" y="194" text-anchor="middle" fill="#bbf7d0">HTML Reports</text>
+  </g>
+</svg>
