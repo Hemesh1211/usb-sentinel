@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Windows USB activity investigator combining endpoint security and digital forensics."
 readme = "README.md"
 requires-python = ">=3.9"
-license = {text = "MIT"}
+license = {file = "LICENSE"}
 keywords = ["usb", "forensics", "dfir", "windows", "security", "sqlite", "event-logs"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",

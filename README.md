@@ -261,4 +261,4 @@ python3 -m pytest -v
 
 ## 📄 License
 
-Released under the [MIT License](pyproject.toml).
+Released under the [MIT License](LICENSE).
